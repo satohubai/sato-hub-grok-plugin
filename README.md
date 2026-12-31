@@ -3,8 +3,8 @@
 Build any crypto agent, from inside Grok Build.
 
 **Sato Agent**: the onchain agent kit. One install gives any AI agent its own
-wallet, swaps, Hyperliquid perps, x402 payments and purchases, inside limits its
-owner sets. <https://satohub.ai/kit>
+wallet, swaps, Hyperliquid perps, x402 payments and purchases, with optional
+limits its owner can set. <https://satohub.ai/kit>
 
 This plugin connects Grok Build to **Sato Hub**, the agent builder hub for
 crypto: a daily-rebuilt map of what onchain agents are built from (frameworks,
